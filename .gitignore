@@ -1,0 +1,6 @@
+LocalDecompile/
+**/bin/
+**/obj/
+*.user
+__pycache__/
+*.pyc
