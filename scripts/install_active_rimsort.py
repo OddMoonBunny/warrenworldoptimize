@@ -45,8 +45,8 @@ def main() -> None:
 
     for mods_root in dict.fromkeys([local_mods, game_mods]):
         target = mods_root / FOLDER_NAME
-        (target / "About").mkdir(parents=True)
-        (target / "1.7" / "Assemblies").mkdir(parents=True)
+        (target / "About").mkdir(parents=True, exist_ok=True)
+        (target / "1.7" / "Assemblies").mkdir(parents=True, exist_ok=True)
         shutil.copy2(source_about, target / "About" / "About.xml")
         shutil.copy2(source_dll, target / "1.7" / "Assemblies" / source_dll.name)
 

@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
-  <ItemGroup><Compile Include="Program.cs" /><Compile Include="../Source/CoreAlgorithms.cs" Link="CoreAlgorithms.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="Program.cs" /><Compile Include="../Source/CoreAlgorithms.cs" Link="CoreAlgorithms.cs" /><Compile Include="../Source/TickWindow.cs" Link="TickWindow.cs" /></ItemGroup>
 </Project>

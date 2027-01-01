@@ -9,9 +9,4 @@ public static class CoreAlgorithms
     {
         return dictionary.TryGetValue(key, out List<TValue> list) && list.Count > 0;
     }
-
-    public static void RemoveIfPresent<T>(List<T> list, T value)
-    {
-        list.Remove(value);
-    }
 }

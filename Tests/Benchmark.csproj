@@ -1,4 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
-  <ItemGroup><Compile Include="Benchmark.cs" /><Compile Include="../Source/CoreAlgorithms.cs" Link="CoreAlgorithms.cs" /></ItemGroup>
+  <PropertyGroup>
+    <RimWorldRoot Condition="'$(RimWorldRoot)' == ''">$(HOME)/.steam/debian-installation/steamapps/common/RimWorld</RimWorldRoot>
+    <HarmonyDll Condition="'$(HarmonyDll)' == ''">$(HOME)/.steam/debian-installation/steamapps/workshop/content/294100/2009463077/1.7/Assemblies/0Harmony.dll</HarmonyDll>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Benchmark.cs" />
+    <Reference Include="Assembly-CSharp"><HintPath>$(RimWorldRoot)/Assembly-CSharp.dll</HintPath></Reference>
+    <Reference Include="UnityStubs"><HintPath>$(RimWorldRoot)/UnityStubs.dll</HintPath></Reference>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyDll)</HintPath></Reference>
+    <Reference Include="WarrenWorldOptimize"><HintPath>../1.7/Assemblies/WarrenWorldOptimize.dll</HintPath></Reference>
+  </ItemGroup>
 </Project>
